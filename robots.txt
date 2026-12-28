@@ -1,0 +1,28 @@
+# robots.txt for TikTok Insight Editor
+User-agent: *
+Allow: /
+
+# Generative & Answer Engine Crawlers (AEO / GEO)
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+# Sitemap & LLM Index
+Sitemap: https://rupesh-raj-ai.github.io/TIK-TOK-INSIGHT-EDITOR/sitemap.xml

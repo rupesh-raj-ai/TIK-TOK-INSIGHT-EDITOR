@@ -1,0 +1,15 @@
+{
+  "name": "tik-tok-insight-editor-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Insight Editor site: creator tools for short-form video and the Android app download page",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx serve -l 3000 .",
+    "start": "npx serve -l 3000 .",
+    "serve": "npx serve -l 3000 ."
+  },
+  "keywords": ["insight editor", "insights editor apk", "hook analyzer", "safe zone checker", "retention calculator", "creator search insights"],
+  "author": "Rupesh Raj",
+  "license": "MIT"
+}
